@@ -1,0 +1,6 @@
+{
+  "name": "Gestor Financeiro Pessoal",
+  "description": "Uma ferramenta intuitiva para planejar metas de economia, registrar despesas diárias e obter insights inteligentes com IA sobre sua saúde financeira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
